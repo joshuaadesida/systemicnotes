@@ -39,6 +39,11 @@
   </script>
   <link rel="icon" type="image/jpeg" href="./assets/systemicnotes-logo.jpg">
   <link rel="stylesheet" href="./assets/publication.css?v=2">
+  <style>
+    .project-entry .ev-cover { aspect-ratio: 1120 / 450; object-fit: cover; object-position: center 34%; }
+    .project-photo-credit { margin: 0; padding: 0 1rem 1rem; }
+    @media (min-width: 1100px) { #projects .project-grid { grid-template-columns: repeat(3,minmax(0,1fr)); } }
+  </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to main content</a>
@@ -63,6 +68,18 @@
     <section class="wrap catalogue" id="projects" tabindex="-1" aria-labelledby="projects-title">
       <h2 id="projects-title">Projects</h2>
       <div class="project-grid">
+        <article class="project">
+          <a class="project-entry" href="./canada-ev-industrial-strategy/" aria-labelledby="ev-title">
+            <img src="./canada-ev-industrial-strategy/ev-assembly-dresden.jpg" width="1300" height="885" alt="An electric vehicle on Volkswagen’s Dresden assembly line." loading="lazy" class="ev-cover">
+            <h3 id="ev-title">Canada’s EV Transition&nbsp;<span aria-hidden="true">↗</span></h3>
+          </a>
+          <div class="body">
+            <p class="meta">SystemicNotes · Interactive policy research · November 2026</p>
+            <p>A five-chapter study of household EV costs, the Canada–China import quota, and the future of unionized manufacturing. Compare ten years of Manitoba driving costs, inspect observed quota use, and explore four proposals for a worker-first industrial strategy.</p>
+          </div>
+          <a class="source" href="./canada-ev-industrial-strategy/source.zip" aria-label="Download the EV industrial strategy source files as a ZIP">Source files <span>(ZIP)</span></a>
+          <p class="meta project-photo-credit"><a href="https://commons.wikimedia.org/wiki/File:ID.3_Produktion_Dresden.jpg">Oliver Killig via VWS.extern</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · resized and cropped</p>
+        </article>
         <article class="project">
           <a class="project-entry" href="./winnipeg-housing-zoning-simulator/" aria-labelledby="winnipeg-title">
             <img src="./assets/winnipeg.webp" width="1120" height="450" alt="Winnipeg’s outline divided into 237 mapped areas.">
