@@ -36,6 +36,11 @@ cp data/evidence.json public/evidence.json
 
 Exact replication requires the same dated raw report and Statistics Canada release vintages. With those inputs in `raw/`, omit `--download`. The parser deliberately fails on a report it cannot reconcile. Review the linked policy notices, narrative dates and projections before publishing a refresh.
 
-## Photo
+## Photography
 
-*ID.3 Produktion Dresden*, Oliver Killig via VWS.extern, June 2021. [Source and attribution](https://commons.wikimedia.org/wiki/File:ID.3_Produktion_Dresden.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The copy included here is resized and recompressed.
+The live project displays Joshua’s supplied wide crop of the Brampton Assembly Plant and a separate photograph of a red Dodge Challenger alongside his editorial. Both photographs are © 2016 Jordan Lenssen. See the [original photo essay](https://lenssenphoto.com/4561016358/fiat-chrysler-brampton-assembly-plant-photoshoot). The code archive omits the Lenssen photographs. To build a local copy with imagery, place authorized files at `public/brampton-assembly-2016.png` (cover) and `public/brampton-dodge-challenger-2016.jpg` (editorial), and update the descriptions and credits for any replacements.
+
+The chapters also use two resized images licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). That license applies to the photographs and their resized copies. They are included in the code archive.
+
+- [Nissan Leaf charging in Lévis](https://commons.wikimedia.org/wiki/File:Nissan_Leaf_Charging_(cropped).jpg) by Bouchecl.
+- [Winnipeg Transit bus 296](https://commons.wikimedia.org/wiki/File:296_(FX3_Regent).jpg) by Winni134.
