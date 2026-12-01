@@ -46,6 +46,11 @@ h2 { font-size: clamp(2.2rem,4.4vw,3.35rem); }
 .project { display: flex; flex-direction: column; border: 1px solid #537c67; background: #fff; }
 .project-entry { display: block; color: var(--ink); text-decoration-thickness: .07em; }
 .project-entry img { display: block; width: 100%; height: auto; border-radius: .9rem .9rem 0 0; }
+.project-entry img.ev-cover { aspect-ratio: 1120 / 450; object-fit: cover; object-position: center 38%; }
+.project-photo-credit { margin: -.65rem var(--pad) .9rem; color: var(--muted); font-size: .82rem; }
+@media (min-width: 66rem) {
+  .project-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
 .project-entry h3 { margin: 1.2rem var(--pad) .55rem; }
 h3 { font-size: clamp(1.44rem,2.65vw,2.08rem); line-height: 1.13; letter-spacing: -.037em; text-wrap: pretty; }
 h3 span { font-weight: 400; }

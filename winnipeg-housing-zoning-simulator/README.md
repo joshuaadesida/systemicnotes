@@ -45,3 +45,7 @@ python research/build_snapshot.py raw public/winnipeg_haf_neighbourhoods.geojson
 ```
 
 Source catalogues include [Winnipeg open data](https://data.winnipeg.ca), [Winnipeg Transit GTFS](https://gtfs.winnipegtransit.com/google_transit.zip), [2021 City neighbourhood profiles](https://legacy.winnipeg.ca/census/2021/) and the [2024 Winnipeg Street Census](https://archive.endhomelessnesswinnipeg.ca/2024-winnipeg-street-census-report/).
+
+## Photographs
+
+[Bloc 10](https://commons.wikimedia.org/wiki/File:Bloc10_exterior_5468796_Architecture.jpg) and [Centre Village](https://commons.wikimedia.org/wiki/File:Centre_Village_by_5468796_Architecture.jpg) by 5468796 Architecture, licensed [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Both images were resized for the website. The same license applies to the resized photographs in the source archive.

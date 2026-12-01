@@ -45,7 +45,15 @@ nav { display: flex; align-items: center; gap: clamp(.8rem, 2.4vw, 2.4rem); }
 nav a { color: #e2ebda; font-size: .875rem; text-decoration: none; white-space: nowrap; }
 nav a:hover { color: white; text-decoration: underline; }
 .hero { background: #e6eddd; border-bottom: 1px solid #c2d1bd; }
-.hero-content { padding-block: clamp(1.2rem, 2.35vw, 2.25rem); }
+.hero-content { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: clamp(1rem, 3vw, 2.75rem); align-items: center; padding-block: clamp(1.2rem, 2.35vw, 2.25rem); }
+.project-photo { margin: 0; min-width: 0; }
+.project-photo img { display: block; width: 100%; height: auto; border-radius: .55rem; }
+.tracker-cover img { aspect-ratio: 16 / 10; object-fit: cover; object-position: center 38%; }
+.project-photo figcaption { margin-top: .45rem; font-size: .82rem; line-height: 1.45; color: var(--muted); }
+.evidence-photo { margin-top: 1rem; }
+@media (max-width: 760px) {
+  .hero-content { grid-template-columns: 1fr; }
+}
 .eyebrow { font-size: .875rem; font-weight: 730; letter-spacing: .065em; text-transform: uppercase; color: var(--link); }
 h1 { font-size: clamp(1.9rem, 3.45vw, 3.25rem); margin-block: .3rem .5rem; font-weight: 760; }
 .hero-copy { max-width: 890px; color: #3b5747; font-size: clamp(1rem, 1.35vw, 1.16rem); }
