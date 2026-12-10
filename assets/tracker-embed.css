@@ -1,0 +1,10 @@
+.tracker-embed { display:block; width:100%; height:52rem; border:1px solid #a3b6a7; box-sizing:border-box; background:#f8f8f0; }
+@media(max-width:48rem) { .tracker-embed { height:62rem; } }
+.tracker-embedded :is(.sn-site-bar,.tracker-masthead,.sn-site-footer,.sn-page-links) { display:none !important; }
+.tracker-embedded .body-content { width:calc(100% - 1rem); padding-block:.35rem; }
+.tracker-embedded .body-content > :not(#explore,#compare) { display:none !important; }
+.tracker-embedded #explore { margin-top:0; }
+.water-paper-grid article #manitoba-explorer { width:min(75rem,calc(100% - 1rem)); }
+.tracker-embedded .advisory-filter { max-width:100%; white-space:normal; }
+.tracker-embedded .advisory-filter span:last-child { min-width:0; }
+.tracker-embedded { scroll-behavior:auto; }

@@ -48,7 +48,6 @@ nav a:hover { color: white; text-decoration: underline; }
 .hero-content { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: clamp(1rem, 3vw, 2.75rem); align-items: center; padding-block: clamp(1.2rem, 2.35vw, 2.25rem); }
 .project-photo { margin: 0; min-width: 0; }
 .project-photo img { display: block; width: 100%; height: auto; border-radius: .55rem; }
-.tracker-cover img { aspect-ratio: 16 / 10; object-fit: cover; object-position: center 38%; }
 .project-photo figcaption { margin-top: .45rem; font-size: .82rem; line-height: 1.45; color: var(--muted); }
 .evidence-photo { margin-top: 1rem; }
 @media (max-width: 760px) {
@@ -259,4 +258,27 @@ footer span:first-child { color: var(--ink); font-weight: 700; }
 @media (max-width: 760px) {
   .masthead nav a { display: inline-flex; align-items: center; min-height: 44px; }
   .site-footer .wrap { justify-content: start; padding-block: .65rem; }
+}
+
+
+/* Keep the title, publication mark and section navigation on one forest field. */
+.sn-tracker .hero { background:var(--sn-forest); color:var(--sn-ink); border-bottom:0; }
+.sn-tracker .hero-content { padding-block:clamp(1.35rem,3vw,2.7rem) 1.25rem; }
+.sn-tracker .hero .eyebrow { color:#d7e0ae; }
+.sn-tracker .hero-copy, .sn-tracker .hero-actions .hero-link { color:var(--sn-ink); }
+.sn-tracker .hero-actions .primary { border-color:#a2c1a5; }
+.tracker-masthead .tracker-brand { justify-self:center; width:min(100%,25.5rem); }
+.tracker-masthead .tracker-brand img { display:block; width:100%; height:auto; }
+.tracker-section-nav { display:flex; flex-wrap:wrap; gap:.2rem clamp(.85rem,3vw,1.95rem); padding-block:.25rem .5rem; }
+.tracker-section-nav a { display:inline-flex; align-items:center; min-height:44px; text-decoration:underline; text-underline-offset:.22em; }
+.tracker-section-nav { justify-content:space-between; align-items:center; }
+.tracker-section-nav nav { display:flex; flex-wrap:wrap; gap:0 clamp(.8rem,2.5vw,1.8rem); }
+.tracker-section-nav .tracker-paper-link { color:var(--sn-ink); font-weight:720; }
+.tracker-section-nav :focus-visible { outline-color:#e2d9ac; }
+.brief .brief-photo { margin-top:1.15rem; }
+.brief .brief-photo figcaption { color:var(--sn-ink); }
+@media (max-width:760px) {
+  .sn-tracker .hero-content { gap:.75rem; padding-block:1.3rem .7rem; }
+  .tracker-masthead .tracker-brand { justify-self:start; width:min(76%,17rem); }
+  .tracker-section-nav { row-gap:0; }
 }

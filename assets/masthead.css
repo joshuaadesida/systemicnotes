@@ -1,0 +1,34 @@
+/* Shared publication masthead */
+:root {--sn-forest:#1d3325;--sn-ink:#eef3e5;--sn-rule:#5a715e}
+.sn-masthead {background:var(--sn-forest)}
+a.sn-brand {display:inline-flex;align-items:center;justify-content:flex-start;width:clamp(11.5rem,18vw,13.5rem);max-width:100%;min-height:44px;padding-block:.35rem;flex:none}
+a.sn-brand img {display:block;width:100%;height:auto;object-fit:contain;border:0;border-radius:0}
+.sn-brand:focus-visible {outline:3px solid #e2d9ac;outline-offset:4px}
+
+
+/* Shared preview chrome. The policy PDF keeps its existing print cover. */
+@media screen {
+  .sn-masthead {background:var(--sn-forest)}
+  .opening > .hero {background:var(--sn-forest)}
+}
+footer.sn-footer {background:var(--sn-forest);color:var(--sn-ink);border-top:1px solid var(--sn-rule)}
+.sn-footer .sn-footer-inner {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.6rem 1.6rem;min-height:0;padding-block:.9rem}
+.sn-footer a:not(.sn-brand) {display:inline-flex;align-items:center;min-height:44px;color:inherit}
+.sn-footer .sn-brand {width:clamp(9.5rem,16vw,11rem)}
+.sn-footer p,.sn-footer small,.sn-footer .sn-footer-credit {margin:0;color:var(--sn-ink);font-weight:400}
+.sn-footer .sn-footer-links {display:flex;flex-wrap:wrap;gap:.2rem 1rem}
+.sn-footer a:focus-visible {outline-color:#e2d9ac}
+@media (max-width:34rem) {
+  .sn-footer .sn-footer-inner {flex-direction:column;flex-wrap:nowrap;align-content:flex-start;align-items:flex-start;justify-content:flex-start;gap:.3rem}
+  .sn-footer .sn-footer-inner .back {margin-left:0}
+}
+
+a.sn-home-link {
+  display:inline-flex; align-items:center; min-height:44px; width:fit-content;
+  max-width:100%; font-weight:650; text-decoration:underline; text-underline-offset:.2em;
+}
+.sn-emblem { display:block; overflow:hidden; aspect-ratio:630 / 471; }
+.sn-emblem img {
+  display:block; width:213.3333%; max-width:none; height:auto;
+  transform:translateX(-4.55%);
+}

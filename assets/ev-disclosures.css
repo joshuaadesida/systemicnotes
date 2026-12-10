@@ -1,0 +1,13 @@
+.ev-tool-panel { background:#f5f6ef; border:1px solid #a5b9a9; padding:.5rem .7rem; }
+.ev-tool-panel > summary { min-height:44px; align-content:center; color:#254d37; font-weight:700; }
+.ev-calculator > [id] { padding-top:.4rem; }
+.analysis-section > :is(.analysis-tool,.ev-tool-panel) {
+  margin:1.15rem 0 1.55rem clamp(.25rem,2vw,1.25rem);
+  border-inline-start:2px solid #a8bdae;
+  padding-inline-start:clamp(.45rem,1.35vw,.9rem);
+}
+.analysis-section .analysis-tool > details, .analysis-section .ev-tool-panel {
+  border-top-color:#b8c9ba;
+}
+
+#household-tool:not(:empty) + .ev-fallback { display:none; }

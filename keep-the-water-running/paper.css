@@ -209,9 +209,9 @@ html:not(.explorer-ready) #explorer-form,html:not(.explorer-ready) .inspect-col,
   .reference-break {break-before:page;font-size:19pt;margin:0 0 10pt}
 }
 
-.identity {display:flex;align-items:center;gap:1rem}
-.publication-logo {display:block;width:5.5rem;height:auto;flex:none}
-@media print {.publication-logo {width:50pt}.identity {gap:8pt}}
+.masthead-inner {padding-block:.5rem}
+.wordmark {display:block;flex:none}
+
 
 @media print {
   .references .print-url {display:block;font:8.4pt/1.2 Arial,sans-serif;color:var(--muted);margin:.8pt 0 0;overflow-wrap:anywhere}
@@ -231,4 +231,63 @@ html:not(.explorer-ready) #explorer-form,html:not(.explorer-ready) .inspect-col,
   #annual-rows {margin-inline:-.5rem}
   #annual-rows table {font-size:.8rem}
   #annual-rows :is(th, td) {padding-inline:.15em}
+}
+
+/* One cover grid. The photograph starts the evidence section. */
+.opening > .hero {background:var(--forest);color:#f8f8f0;border-top:0}
+.opening > .hero .hero-inner {display:block;padding-block:clamp(2rem,5vw,4rem)}
+.opening > .hero h1 {max-width:21ch}
+.opening > .hero .dek {max-width:36ch;color:#e6eddd}
+.opening > .hero .byline {color:#e6eddd}
+.opening > .hero .kicker {color:#e2d9ac}
+#evidence .place-photo {margin:1.2rem 0}
+#evidence .place-photo img {aspect-ratio:2.9;object-position:center 54%}
+@media print {
+  .opening > .hero {background:#18372b;border:0;margin-bottom:15pt}
+  .opening > .hero .hero-inner {padding:13pt 17pt 15pt}
+  .opening > .hero h1 {max-width:none;margin:.15em 0 .22em}
+  .cover-logo {display:block !important;width:162pt;height:auto;margin:0 0 5pt}
+  .opening > .hero .kicker {margin:2pt 0 0}
+  .opening > .hero .dek {max-width:none}
+  #evidence .place-photo {margin:7pt 0}
+  #evidence .place-photo img {height:93pt;object-fit:cover}
+}
+
+/* Reading cover and in-paper wayfinding. The downloadable print edition has its own cover. */
+@media screen {
+  .opening > .hero .water-cover {
+    display: grid;
+    grid-template-columns: minmax(0, 2.1fr) minmax(0, 1fr);
+    grid-template-areas: "kicker mark" "heading mark" "actions actions";
+    gap: 0 clamp(1.2rem, 4vw, 3.5rem);
+    padding-block: clamp(1.55rem, 3.8vw, 3.1rem) 1.05rem;
+  }
+  .water-cover .kicker { grid-area: kicker; margin: 0; align-self: end; }
+  .water-heading { grid-area: heading; }
+  .water-cover h1 { font-size: clamp(2.5rem, 5.6vw, 4.5rem); margin: .12em 0 .15em; }
+  .water-cover .dek { font-size: clamp(1.18rem, 2.5vw, 1.85rem); margin: 0; line-height: 1.23; }
+  .water-cover .byline { margin: .65rem 0 0; }
+  .water-home { grid-area: mark; justify-self: center; align-self: center; display: inline-flex;
+    flex-direction: column; align-items: center; gap: .24rem; min-height: 44px; color: #faf5df;
+    text-decoration: none; font: 700 clamp(1.1rem, 1.9vw, 1.55rem)/1.15 var(--serif); }
+  .water-home:hover, .water-home:focus-visible { text-decoration: underline; }
+  .water-emblem { display: block; width: clamp(8rem, 17vw, 15rem); aspect-ratio: 630 / 471; overflow: hidden; }
+  .water-emblem img { display: block; max-width: none; width: 213.3333%; height: auto; transform: translateX(-4.55%); }
+  .water-cover .paper-actions { grid-area: actions; margin: 1.1rem 0 0; gap: .5rem; }
+  .water-cover .paper-section-nav { grid-area: links; display: flex; flex-wrap: wrap; align-items: center;
+    gap: 0 clamp(1.1rem, 3vw, 2.4rem);  margin-top: 1.25rem; padding-top: .3rem; }
+  .paper-section-nav a { display: inline-flex; align-items: center; min-height: 44px; color: #edf3e6; font-size: .96rem; }
+  .water-cover :focus-visible { outline-color: #f5d9a8; }
+}
+@media screen and (max-width: 38rem) {
+  .opening > .hero .water-cover {
+    grid-template-columns: minmax(0,1fr) auto; grid-template-areas: "kicker mark" "heading heading" "actions actions";
+    column-gap: .5rem; padding-block: .7rem .85rem;
+  }
+  .water-cover .kicker { align-self: center; }
+  .water-home { flex-direction: row; gap: .3rem; font-size: .98rem; }
+  .water-emblem { width: 3.15rem; }
+  .water-cover .paper-actions { margin-top: .8rem; }
+  .water-cover .button { min-height: 44px; padding: .48rem .62rem; font-size: .91rem; }
+  .water-cover .paper-section-nav { margin-top: .8rem; padding-top: .12rem; column-gap: 1rem; }
 }

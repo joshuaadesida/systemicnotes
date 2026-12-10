@@ -39,34 +39,64 @@
   </script>
   <link rel="icon" type="image/jpeg" href="./assets/systemicnotes-logo.jpg">
   <link rel="stylesheet" href="./assets/publication.css?v=3">
+  <link rel="stylesheet" href="./assets/masthead.css">
+  <link rel="stylesheet" href="assets/interior-nav.css">
+  <script defer src="assets/interior-nav.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to main content</a>
-  <header class="masthead" id="top">
-    <div class="wrap masthead-inner">
-      <a class="brand" href="./" aria-label="SystemicNotes home">SystemicNotes</a>
-      <nav aria-label="Publication"><a href="#policy-papers">Policy Papers</a><a href="#projects">Projects</a><a href="#essays">Essays</a><a href="#readings">Recommended readings</a><a href="#videos">Videos</a></nav>
-    </div>
-  </header>
-  <main id="main" tabindex="-1">
-    <div class="hero">
-      <div class="wrap hero-inner">
+<!-- SystemicNotes interior navigation -->
+<div class="sn-site-bar">
+  <nav class="sn-site-nav" aria-label="SystemicNotes">
+    <a href="./" aria-current="page">Home</a>
+      <details>
+        <summary>Policy Papers</summary>
+        <ul class="sn-site-menu">
+          <li><a href="keep-the-water-running/">Keep the Water Running</a></li>
+          <li><a href="canada-ev-industrial-strategy/policy/">Canada’s EV Transition</a></li>
+        </ul>
+      </details>
+      <details>
+        <summary>Interactive Projects</summary>
+        <ul class="sn-site-menu">
+          <li><a href="winnipeg-housing-zoning-simulator/">Winnipeg Housing &amp; Zoning Reform Simulator</a></li>
+          <li><a href="first-nations-infrastructure-tracker/">First Nations Infrastructure, Water &amp; Capital Gap Tracker</a></li>
+          <li><a href="canada-ev-industrial-strategy/">Canada’s EV Transition</a></li>
+        </ul>
+      </details>
+      <details>
+        <summary>Essays</summary>
+        <ul class="sn-site-menu">
+          <li><a href="writing/enclosing-the-commons/">Enclosing the Commons Under the Banner of “Reconciliation”</a></li>
+          <li><a href="writing/rituals-of-ownership/">Rituals of Ownership</a></li>
+        </ul>
+      </details>
+  </nav>
+</div>
+<!-- End SystemicNotes interior navigation -->
+  <header class="hero sn-masthead sn-home" id="top">
+    <div class="wrap hero-inner">
         <div>
           <p class="byline">By Joshua Adesida</p>
           <h1>Systemic<em>Notes</em></h1>
           <p class="intro">Essays and interactive research on land, housing and political power.</p>
-          <div class="hero-links"><a href="#policy-papers">Read the policy paper <span aria-hidden="true">↓</span></a><a href="#projects">Explore the projects <span aria-hidden="true">↓</span></a><a href="#essays">Read the essays <span aria-hidden="true">↓</span></a></div>
         </div>
-        <img class="logo" src="./assets/systemicnotes-logo.jpg" alt="Systemic Notes 2026 emblem with a swan, a rose rising from an open book, and a turtle" width="1024" height="1024" fetchpriority="high">
-      </div>
+      <a class="sn-home-emblem" href="./" aria-label="SystemicNotes home"><img src="./assets/systemicnotes-watercolor.png" width="1344" height="608" alt=""></a>
     </div>
+  </header>
+  <main id="main" tabindex="-1">
     <section class="wrap catalogue" id="policy-papers" tabindex="-1" aria-labelledby="policy-papers-title">
       <h2 id="policy-papers-title">Policy Papers</h2>
       <div class="essay-grid">
-        <article class="essay featured" style="grid-column: 1 / -1">
+        <article class="essay featured">
           <h3><a href="./keep-the-water-running/">Keep the Water Running&nbsp;<span aria-hidden="true">→</span></a></h3>
           <p class="meta">SystemicNotes · <time datetime="2026-12">December 2026</time></p>
-          <p>Ten-year federal funding for water systems under First Nations control in Manitoba.</p>
+          <p>First Nations people have a right to safe drinking water. Canada’s failure to secure it for families who have spent years under an advisory is a moral failure. Someone gets to decide which needs are urgent. Someone else has to wait.</p>
+        </article>
+        <article class="essay">
+          <h3><a href="./canada-ev-industrial-strategy/policy/">Canada’s EV Transition&nbsp;<span aria-hidden="true">→</span></a></h3>
+          <p class="meta">Green industrial strategy vs. free-trade offshoring</p>
+          <p>Say Ottawa helps an automaker build a plant. A few years later the company wants to move production. Who gets to make that call? The people whose taxes helped pay for the plant have money in it. The workers have their livelihoods in it.</p>
         </article>
       </div>
     </section>
@@ -75,25 +105,27 @@
       <div class="project-grid">
         <article class="project">
           <a class="project-entry" href="./winnipeg-housing-zoning-simulator/" aria-labelledby="winnipeg-title">
-            <img src="./assets/winnipeg.webp" width="1120" height="450" alt="Winnipeg’s outline divided into 237 mapped areas.">
+            <img src="./assets/winnipeg-orbital.webp" width="1120" height="450" alt="Oblique view from orbit of Winnipeg’s street grid and the winding Red and Assiniboine rivers." loading="lazy" decoding="async">
             <h3 id="winnipeg-title">Winnipeg Housing &amp; Zoning Reform Simulator&nbsp;<span aria-hidden="true">↗</span></h3>
           </a>
           <div class="body">
-            <p class="meta">SystemicNotes · Interactive policy research · November 2026</p>
+            <p class="meta">SystemicNotes · Interactive policy research</p>
             <p>I built this simulator after attending Winnipeg’s zoning consultation. It combines City assessment, permit and census records with transit schedules across 237 mapped areas. Readers can compare scenarios by changing assumptions about zoning, development take-up and non-market housing. The tool makes its sources, methods, limits and scenario data available for review.</p>
           </div>
           <a class="source" href="./winnipeg-housing-zoning-simulator/source.zip" aria-label="Download the Winnipeg simulator source files as a ZIP">Source files <span>(ZIP)</span></a>
+          <p class="project-photo-credit">Winnipeg from orbit, 2018. Image courtesy of the Earth Science and Remote Sensing Unit, NASA Johnson Space Center · <a href="https://eol.jsc.nasa.gov/searchphotos/photo.pl?frame=084718&amp;mission=ISS056&amp;roll=E">ISS056-E-084718</a> · cropped.</p>
         </article>
         <article class="project">
           <a class="project-entry" href="./first-nations-infrastructure-tracker/" aria-labelledby="tracker-title">
-            <img src="./assets/first-nations.webp" width="1120" height="450" alt="Manitoba’s provincial outline and lakes with markers for 63 First Nations.">
+            <img class="bloodvein-card-photo" src="./assets/bloodvein-river-2003.jpg" width="1120" height="840" alt="Buildings and roads at Bloodvein First Nation beside the wooded channels of the Bloodvein River." loading="lazy" decoding="async">
             <h3 id="tracker-title">First Nations Infrastructure, Water &amp; Capital Gap Tracker&nbsp;<span aria-hidden="true">↗</span></h3>
           </a>
           <div class="body">
-            <p class="meta">SystemicNotes · Interactive policy research · November 2026</p>
+            <p class="meta">SystemicNotes · Interactive policy research</p>
             <p>I wanted to see what public spending changes on the ground. I brought public water-advisory and infrastructure funding records into searchable profiles for 63 Manitoba First Nations. Readers can compare communities side by side, follow the sources and see where incomplete records limit comparisons.</p>
           </div>
           <a class="source" href="https://github.com/joshuaadesida/systemicnotes/tree/main/first-nations-infrastructure-tracker" aria-label="View the First Nations tracker source files on GitHub">Source files <span>(GitHub)</span></a>
+          <p class="project-photo-credit">Bloodvein First Nation at the mouth of the Bloodvein River, 2003. <a href="https://commons.wikimedia.org/wiki/File:Bloodvein_River_Manitoba.jpg">Photo by Timkal</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/" rel="license">CC BY-SA 3.0</a> · resized and cropped.</p>
         </article>
         <article class="project">
           <a class="project-entry" href="./canada-ev-industrial-strategy/" aria-labelledby="ev-title">
@@ -101,8 +133,8 @@
             <h3 id="ev-title">Canada’s EV Transition&nbsp;<span aria-hidden="true">↗</span></h3>
           </a>
           <div class="body">
-            <p class="meta">SystemicNotes · Interactive policy research · November 2026</p>
-            <p>What would it take to get off fossil fuels and build transport that works for riders and workers? Compare ten years of Manitoba driving costs, explore the Canada–China EV quota, and see what a worker-first industrial strategy could ask of automakers and public fleets.</p>
+            <p class="meta">SystemicNotes · Interactive policy research</p>
+            <p>Compare a gas car and an electric car in Manitoba over ten years. Change where you charge, how far you drive and what you pay. You can also explore import quotas, new vehicle registrations, jobs and wages.</p>
           </div>
           <a class="source" href="./canada-ev-industrial-strategy/source.zip" aria-label="Download the Canada’s EV Transition source files as a ZIP">Source files <span>(ZIP)</span></a>
           <p class="project-photo-credit">Brampton Assembly, 2016. Photo © <a href="https://lenssenphoto.com/4561016358/fiat-chrysler-brampton-assembly-plant-photoshoot">Jordan Lenssen</a>.</p>
@@ -114,21 +146,49 @@
       <div class="essay-grid">
         <article class="essay featured">
           <h3><a href="./writing/enclosing-the-commons/">Enclosing the Commons Under the Banner of “Reconciliation”&nbsp;<span aria-hidden="true">→</span></a></h3>
-          <p class="meta">SystemicNotes · <time datetime="2026-11-20">November 20, 2026</time></p>
+          <p class="meta">SystemicNotes</p>
           <p>In this essay, I use Naawi-Oodena in Winnipeg to ask who gets to decide what happens to Treaty land. I trace how law, ownership and financing shape the power First Nations can exercise in practice.</p>
         </article>
         <article class="essay">
           <h3><a href="./writing/rituals-of-ownership/">Rituals of Ownership&nbsp;<span aria-hidden="true">→</span></a></h3>
-          <p class="meta">SystemicNotes · <time datetime="2026-09-30">September 30, 2026</time></p>
+          <p class="meta">SystemicNotes</p>
           <p>I look at how everyday expectations around marriage and ownership reinforce patriarchal power, and what it means for men to take responsibility for changing it.</p>
         </article>
       </div>
     </section>
-    <div class="wrap collections">
-      <section id="readings" tabindex="-1" aria-labelledby="readings-title"><h2 id="readings-title">Recommended readings</h2><p>Coming soon</p></section>
-      <section id="videos" tabindex="-1" aria-labelledby="videos-title"><h2 id="videos-title">Videos</h2><p>Coming soon</p></section>
+    <div class="wrap collections" hidden>
+      <section hidden id="readings" tabindex="-1" aria-labelledby="readings-title"><h2 id="readings-title">Recommended readings</h2><p>Coming soon</p></section>
+      <section hidden id="videos" tabindex="-1" aria-labelledby="videos-title"><h2 id="videos-title">Videos</h2><p>Coming soon</p></section>
     </div>
   </main>
-  <footer><div class="wrap"><p>SystemicNotes · Joshua Adesida</p><a href="#top">Back to top ↑</a></div></footer>
+  <div class="sn-page-links"><a href="#top">Back to top ↑</a></div>
+<footer class="sn-site-footer">
+  <div class="sn-footer-signature"><img src="assets/systemicnotes-emblem.png" width="700" height="608" alt=""><span>Joshua Adesida</span></div>
+  <nav class="sn-site-nav" aria-label="SystemicNotes footer">
+    <a href="./" aria-current="page">Home</a>
+      <details>
+        <summary>Policy Papers</summary>
+        <ul class="sn-site-menu">
+          <li><a href="keep-the-water-running/">Keep the Water Running</a></li>
+          <li><a href="canada-ev-industrial-strategy/policy/">Canada’s EV Transition</a></li>
+        </ul>
+      </details>
+      <details>
+        <summary>Interactive Projects</summary>
+        <ul class="sn-site-menu">
+          <li><a href="winnipeg-housing-zoning-simulator/">Winnipeg Housing &amp; Zoning Reform Simulator</a></li>
+          <li><a href="first-nations-infrastructure-tracker/">First Nations Infrastructure, Water &amp; Capital Gap Tracker</a></li>
+          <li><a href="canada-ev-industrial-strategy/">Canada’s EV Transition</a></li>
+        </ul>
+      </details>
+      <details>
+        <summary>Essays</summary>
+        <ul class="sn-site-menu">
+          <li><a href="writing/enclosing-the-commons/">Enclosing the Commons Under the Banner of “Reconciliation”</a></li>
+          <li><a href="writing/rituals-of-ownership/">Rituals of Ownership</a></li>
+        </ul>
+      </details>
+  </nav>
+</footer>
 </body>
 </html>

@@ -220,3 +220,18 @@ button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-v
   .essay-text { max-width: none; font-size: 11pt; }
   .essay-text h2, .essay-text h3 { break-after: avoid; }
 }
+
+/* Keep the same essay text and outline under the shared title and artwork. */
+.essay-heading {
+  display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.35fr);
+  gap:clamp(1rem,4vw,3rem); align-items:center;
+}
+.essay-heading .essay-title { padding-block:clamp(1.75rem,4.2vw,3.6rem); }
+.essay-heading .essay-title h1 { text-wrap:pretty; }
+.essay-emblem { width:100%; }
+@media (max-width:39rem) {
+  .essay-header .wrap { position:relative; }
+  .essay-heading { display:block; }
+  .essay-heading .essay-title { padding-block:2.3rem 1.65rem; }
+  .essay-emblem { position:absolute; right:1rem; top:.38rem; width:3.45rem; }
+}

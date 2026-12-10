@@ -27,39 +27,72 @@
   <link rel="stylesheet" href="styles.css?v=3">
   <script defer src="snapshot.js"></script>
   <script defer src="tracker.js"></script>
+  <link rel="stylesheet" href="../assets/masthead.css">
+  <link rel="stylesheet" href="../assets/interior-nav.css">
+  <script defer src="../assets/interior-nav.js"></script>
+  <link rel="stylesheet" href="../assets/tracker-embed.css">
+  <script src="../assets/tracker-embed-child.js"></script>
 </head>
-<body>
+<body class="sn-tracker">
   <a class="skip" href="#main">Skip to main content</a>
-  <header class="masthead">
-    <div class="wrap masthead-content">
-      <a class="brand" href="https://joshuaadesida.github.io/systemicnotes/" aria-label="SystemicNotes home by Joshua Adesida"><img class="brand-icon" src="../assets/systemicnotes-logo.jpg" alt="" width="36" height="36"> <span class="wordmark">SystemicNotes</span><span class="masthead-author">Joshua Adesida</span></a>
-      <nav aria-label="Main navigation">
-        <a href="#explore">Explore</a><a href="#evidence">Evidence</a><a href="#brief">Policy brief</a><a href="#methods">Sources</a>
+<!-- SystemicNotes interior navigation -->
+<div class="sn-site-bar">
+  <nav class="sn-site-nav" aria-label="SystemicNotes">
+    <a href="../">Home</a>
+      <details>
+        <summary>Policy Papers</summary>
+        <ul class="sn-site-menu">
+          <li><a href="../keep-the-water-running/">Keep the Water Running</a></li>
+          <li><a href="../canada-ev-industrial-strategy/policy/">Canada’s EV Transition</a></li>
+        </ul>
+      </details>
+      <details>
+        <summary>Interactive Projects</summary>
+        <ul class="sn-site-menu">
+          <li><a href="../winnipeg-housing-zoning-simulator/">Winnipeg Housing &amp; Zoning Reform Simulator</a></li>
+          <li><a href="./" aria-current="page">First Nations Infrastructure, Water &amp; Capital Gap Tracker</a></li>
+          <li><a href="../canada-ev-industrial-strategy/">Canada’s EV Transition</a></li>
+        </ul>
+      </details>
+      <details>
+        <summary>Essays</summary>
+        <ul class="sn-site-menu">
+          <li><a href="../writing/enclosing-the-commons/">Enclosing the Commons Under the Banner of “Reconciliation”</a></li>
+          <li><a href="../writing/rituals-of-ownership/">Rituals of Ownership</a></li>
+        </ul>
+      </details>
+  </nav>
+</div>
+<!-- End SystemicNotes interior navigation -->
+  <header class="masthead sn-masthead tracker-masthead">
+    <div class="hero">
+      <div class="wrap hero-content">
+        <div>
+          <p class="eyebrow">Joshua Adesida</p>
+          <h1>First Nations Infrastructure, Water &amp; Capital Gap Tracker</h1>
+          <p class="hero-copy">I wanted to see what public spending changes on the ground. This tracker brings together records on water, winter roads, housing and infrastructure investment across Manitoba First Nations.</p>
+          <nav class="hero-actions" aria-label="Start exploring the tracker">
+            <a class="button primary" href="#explore">Explore the map</a>
+            <a class="hero-link" href="?nation=306&amp;layer=water#community-profile">Start with Tataskweyak</a>
+          </nav>
+        </div>
+        <div class="tracker-brand">
+          <img src="../assets/systemicnotes-watercolor.png" width="1344" height="608" alt="SystemicNotes 2026">
+        </div>
+      </div>
+    </div>
+    <div class="wrap tracker-section-nav">
+      <a class="tracker-paper-link" href="../keep-the-water-running/">Read Keep the Water Running - Policy Paper</a>
+      <nav aria-label="Tracker sections">
+        <a href="#explore">Explore</a>
+        <a href="#evidence">Evidence</a>
+        <a href="#brief">Policy Brief</a>
+        <a href="#methods">Sources</a>
       </nav>
     </div>
   </header>
 
   <main id="main" tabindex="-1">
-    <section class="hero">
-      <div class="wrap hero-content">
-        <div>
-          <p class="eyebrow">A SystemicNotes project by Joshua Adesida</p>
-          <h1>First Nations Infrastructure, Water &amp; Capital Gap Tracker</h1>
-          <p class="hero-copy">I wanted to see what public spending changes on the ground. This tracker brings together records on water, winter roads, housing and infrastructure investment across Manitoba First Nations.</p>
-          <nav class="hero-actions" aria-label="Start exploring the tracker">
-            <a class="button primary" href="#explore">Explore the map</a>
-            <a class="button secondary" href="../keep-the-water-running/">Read Keep the Water Running</a>
-            <a class="hero-link" href="?nation=306&amp;layer=water#community-profile">Start with Tataskweyak</a>
-            <a class="hero-link" href="#brief">Read the policy brief</a>
-          </nav>
-        </div>
-        <figure class="project-photo tracker-cover">
-          <img src="garden-hill-island-lake.jpg" width="1280" height="960" alt="Aerial view of buildings and roads at Garden Hill First Nation along the shoreline of Island Lake." fetchpriority="high">
-          <figcaption>Garden Hill First Nation on Island Lake, 2008. <a href="https://commons.wikimedia.org/wiki/File:Garden_Hill_First_Nations.JPG">Timkal</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · resized and cropped for display.</figcaption>
-        </figure>
-      </div>
-    </section>
-
     <div class="wrap body-content">
       <section id="explore" class="section explorer" tabindex="-1" aria-labelledby="explore-heading">
         <div class="section-heading explorer-heading">
@@ -179,6 +212,10 @@
           <p class="eyebrow">Policy brief</p>
           <h2 id="brief-heading">Who gets to decide what counts as progress?</h2>
           <p>I start from the view that safe water, livable housing and dependable access to supplies are collective needs. I look at budgets and jurisdiction because they shape who gets the resources to meet those needs, who sets the terms, and who has to wait.</p>
+        <figure class="project-photo brief-photo">
+          <img src="garden-hill-island-lake.jpg" width="1280" height="960" alt="Aerial view of buildings and roads at Garden Hill First Nation along the shoreline of Island Lake." loading="lazy" decoding="async">
+          <figcaption>Garden Hill First Nation on Island Lake, 2008. <a href="https://commons.wikimedia.org/wiki/File:Garden_Hill_First_Nations.JPG">Timkal</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · resized for display.</figcaption>
+        </figure>
         </div>
         <div class="brief-body">
           <h3>What the Manitoba snapshot shows</h3>
@@ -233,10 +270,34 @@
     <label id="share-fallback" for="share-url" hidden>Share link <input id="share-url" type="url" readonly></label>
     <button class="link-button" id="dismiss-share" type="button">Dismiss</button>
   </div>
-  <footer class="site-footer"><div class="wrap">
-    <span>SystemicNotes · Joshua Adesida</span>
-    <span>Independent public policy research</span>
-    <a class="footer-back" href="https://joshuaadesida.github.io/systemicnotes/#projects"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m7-7-7 7 7 7"/></svg>Back to all projects</a>
-  </div></footer>
+  <div class="sn-page-links"><span>Independent public policy research</span> <a class="footer-back" href="../#projects"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m7-7-7 7 7 7"/></svg>Back to all projects</a></div>
+<footer class="sn-site-footer">
+  <div class="sn-footer-signature"><img src="../assets/systemicnotes-emblem.png" width="700" height="608" alt=""><span>Joshua Adesida</span></div>
+  <nav class="sn-site-nav" aria-label="SystemicNotes footer">
+    <a href="../">Home</a>
+      <details>
+        <summary>Policy Papers</summary>
+        <ul class="sn-site-menu">
+          <li><a href="../keep-the-water-running/">Keep the Water Running</a></li>
+          <li><a href="../canada-ev-industrial-strategy/policy/">Canada’s EV Transition</a></li>
+        </ul>
+      </details>
+      <details>
+        <summary>Interactive Projects</summary>
+        <ul class="sn-site-menu">
+          <li><a href="../winnipeg-housing-zoning-simulator/">Winnipeg Housing &amp; Zoning Reform Simulator</a></li>
+          <li><a href="./" aria-current="page">First Nations Infrastructure, Water &amp; Capital Gap Tracker</a></li>
+          <li><a href="../canada-ev-industrial-strategy/">Canada’s EV Transition</a></li>
+        </ul>
+      </details>
+      <details>
+        <summary>Essays</summary>
+        <ul class="sn-site-menu">
+          <li><a href="../writing/enclosing-the-commons/">Enclosing the Commons Under the Banner of “Reconciliation”</a></li>
+          <li><a href="../writing/rituals-of-ownership/">Rituals of Ownership</a></li>
+        </ul>
+      </details>
+  </nav>
+</footer>
 </body>
 </html>

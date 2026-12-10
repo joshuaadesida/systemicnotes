@@ -28,21 +28,52 @@
   <link rel="stylesheet" href="../../assets/reading/base.css">
   <link rel="stylesheet" href="../../assets/reading/essay.css">
   <script src="../../assets/reading/speed-reader.js?v=2" defer></script>
+  <link rel="stylesheet" href="../../assets/masthead.css">
+  <link rel="stylesheet" href="../../assets/interior-nav.css">
+  <script defer src="../../assets/interior-nav.js"></script>
 </head>
 <body>
 
   <a class="skip" href="#essay-text">Skip to essay</a>
-  <header class="essay-header">
+<!-- SystemicNotes interior navigation -->
+<div class="sn-site-bar">
+  <nav class="sn-site-nav" aria-label="SystemicNotes">
+    <a href="../../">Home</a>
+      <details>
+        <summary>Policy Papers</summary>
+        <ul class="sn-site-menu">
+          <li><a href="../../keep-the-water-running/">Keep the Water Running</a></li>
+          <li><a href="../../canada-ev-industrial-strategy/policy/">Canada’s EV Transition</a></li>
+        </ul>
+      </details>
+      <details>
+        <summary>Interactive Projects</summary>
+        <ul class="sn-site-menu">
+          <li><a href="../../winnipeg-housing-zoning-simulator/">Winnipeg Housing &amp; Zoning Reform Simulator</a></li>
+          <li><a href="../../first-nations-infrastructure-tracker/">First Nations Infrastructure, Water &amp; Capital Gap Tracker</a></li>
+          <li><a href="../../canada-ev-industrial-strategy/">Canada’s EV Transition</a></li>
+        </ul>
+      </details>
+      <details>
+        <summary>Essays</summary>
+        <ul class="sn-site-menu">
+          <li><a href="../enclosing-the-commons/">Enclosing the Commons Under the Banner of “Reconciliation”</a></li>
+          <li><a href="./" aria-current="page">Rituals of Ownership</a></li>
+        </ul>
+      </details>
+  </nav>
+</div>
+<!-- End SystemicNotes interior navigation -->
+  <header class="essay-header sn-masthead">
     <div class="wrap">
-      <nav class="essay-nav" aria-label="SystemicNotes navigation">
-        <a class="essay-brand" href="../../index.html" aria-label="SystemicNotes home"><img src="../../assets/systemicnotes-logo.jpg" width="36" height="36" alt="">SystemicNotes</a>
-        <a href="../../index.html#essays">← Back to essays</a>
-      </nav>
+      <div class="essay-heading">
       <div class="essay-title">
         <h1>Rituals of Ownership</h1>
         <div class="essay-deck"><p><em>The expectation for women to take a man's last name is the same logic that allowed the Cornell 7 to happen.</em></p>
 </div>
         <p class="byline">Joshua Adesida · SystemicNotes</p>
+      </div>
+      <div class="sn-emblem essay-emblem"><img src="../../assets/systemicnotes-watercolor.png" width="1344" height="608" alt=""></div>
       </div>
     </div>
   </header>
@@ -125,6 +156,34 @@
     <div id="reader-status" class="sr-only" role="status"></div>
   </dialog>
 
-  <footer><nav class="wrap" aria-label="More from SystemicNotes"><a href="../../index.html#essays">All essays</a><a href="../enclosing-the-commons/index.html">Read Enclosing the Commons Under the Banner of “Reconciliation” →</a></nav></footer>
+  <div class="sn-page-links"><a href="../enclosing-the-commons/index.html">Read Enclosing the Commons Under the Banner of “Reconciliation” →</a></div>
+<footer class="sn-site-footer">
+  <div class="sn-footer-signature"><img src="../../assets/systemicnotes-emblem.png" width="700" height="608" alt=""><span>Joshua Adesida</span></div>
+  <nav class="sn-site-nav" aria-label="SystemicNotes footer">
+    <a href="../../">Home</a>
+      <details>
+        <summary>Policy Papers</summary>
+        <ul class="sn-site-menu">
+          <li><a href="../../keep-the-water-running/">Keep the Water Running</a></li>
+          <li><a href="../../canada-ev-industrial-strategy/policy/">Canada’s EV Transition</a></li>
+        </ul>
+      </details>
+      <details>
+        <summary>Interactive Projects</summary>
+        <ul class="sn-site-menu">
+          <li><a href="../../winnipeg-housing-zoning-simulator/">Winnipeg Housing &amp; Zoning Reform Simulator</a></li>
+          <li><a href="../../first-nations-infrastructure-tracker/">First Nations Infrastructure, Water &amp; Capital Gap Tracker</a></li>
+          <li><a href="../../canada-ev-industrial-strategy/">Canada’s EV Transition</a></li>
+        </ul>
+      </details>
+      <details>
+        <summary>Essays</summary>
+        <ul class="sn-site-menu">
+          <li><a href="../enclosing-the-commons/">Enclosing the Commons Under the Banner of “Reconciliation”</a></li>
+          <li><a href="./" aria-current="page">Rituals of Ownership</a></li>
+        </ul>
+      </details>
+  </nav>
+</footer>
 </body>
 </html>

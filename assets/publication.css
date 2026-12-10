@@ -96,3 +96,29 @@ footer .wrap { padding-block: .85rem; }
   .hero-inner { grid-template-columns: minmax(0,1fr) 4rem; }
   h1 { font-size: 2.35rem; }
 }
+
+/* The masthead carries the publication mark. */
+.hero-inner {display:block}
+.hero-inner > div {display:block}
+
+
+/* One homepage band, with the publication navigation below the title. */
+.sn-home .hero-inner {display:grid;grid-template-columns:minmax(0,1.55fr) minmax(13rem,1fr);align-items:center;gap:clamp(1rem,4vw,3.5rem);padding-block:clamp(1.35rem,3.8vw,3.1rem) clamp(.65rem,1.5vw,1.2rem)}
+.sn-home .hero-inner > div {display:block;min-width:0}
+.sn-home-emblem {display:block;width:min(100%,25rem);aspect-ratio:698 / 608;overflow:hidden;justify-self:start}
+.sn-home-emblem img {display:block;width:192.55%;max-width:none;height:auto}
+.sn-home-nav {padding-block:.25rem .35rem}
+.sn-home-nav nav {display:flex;align-items:center;flex-wrap:wrap;gap:.2rem clamp(.85rem,3vw,2rem)}
+.sn-home-nav a {display:inline-flex;align-items:center;min-height:44px;text-underline-offset:.22em}
+@media (max-width:54rem) {
+  .sn-home .hero-inner {grid-template-columns:minmax(0,1fr) minmax(9rem,.45fr);gap:1rem}
+  .sn-home h1 {font-size:clamp(2.7rem,8.5vw,5rem)}
+}
+@media (max-width:33rem) {
+  .sn-home .hero-inner {grid-template-columns:minmax(0,1fr);gap:.65rem}
+  .sn-home-emblem {width:min(63%,14rem);justify-self:start}
+}
+
+.project-entry .bloodvein-card-photo { aspect-ratio: 1120 / 450; object-fit: cover; object-position: center 52%; }
+
+.collections:has(> section[hidden]):not(:has(> section:not([hidden]))) { display:none; }
