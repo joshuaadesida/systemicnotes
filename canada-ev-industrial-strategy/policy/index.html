@@ -15,6 +15,7 @@
 <script defer src="../../assets/paper-rail.js"></script>
 <link rel="stylesheet" href="../../assets/ev-disclosures.css">
 <link rel="canonical" href="https://joshuaadesida.github.io/systemicnotes/canada-ev-industrial-strategy/policy/">
+<link rel="stylesheet" href="./reading-layout.css">
 <link rel="icon" type="image/png" href="../../assets/systemicnotes-emblem.png">
 </head><body>
 <a class="skip" href="#main">Skip to content</a>
@@ -66,15 +67,25 @@
   </div>
   <div class="paper-grid ev-paper-grid"><aside class="paper-rail"><details class="paper-contents" data-start="Introduction"><summary>On this page <span class="paper-current"></span></summary><nav aria-label="Paper sections">
 <h2>In this analysis</h2>
-<ul><li><a href="#quota">Trade and imports</a></li><li><a href="#energy">Fuel and mobility</a></li><li><a href="#household">Household costs</a></li><li><a href="#industry">Jobs and ownership</a></li><li><a href="#blueprint">What Ottawa should do</a></li><li><a href="#methods">Methods and sources</a></li></ul>
-<h3>Interactive tools</h3>
-<ul class="tool-links"><li><a href="#calculator">Cost calculator</a></li><li><a href="#registrations-data">EV registrations</a></li><li><a href="#quota-data">Import quota</a></li><li><a href="#payroll-data">Jobs and labour rules</a></li><li><a href="#evidence-download">Data download</a></li></ul>
+<ul><li><a href="#timeline">Timeline</a></li><li><a href="#quota">Trade and imports</a></li><li><a href="#energy">Fuel and mobility</a></li><li><a href="#household">Household costs</a></li><li><a href="#industry">Jobs and ownership</a></li><li><a href="#blueprint">What Ottawa should do</a></li><li><a href="#interactive-tools">Interactive tools</a></li><li><a href="#methods">Methods and sources</a></li></ul>
 </nav></details></aside><div class="shell policy-page"><article>
     <div class="analysis-intro">
 <p>Say Ottawa helps an automaker build a plant. A few years later the company wants to move production. Who gets to make that call? The people whose taxes helped pay for the plant have money in it. The workers have their livelihoods in it. That’s the part of private ownership I object to. If we’re going to share the risk, we ought to share the power.</p>
 <p>I’m an anti-capitalist. I’d rather nationalize the auto industry and bring transportation under public ownership. In the meantime, Ottawa should make public support and additional market access conditional on production and labour commitments it can enforce. Governments should pool public bus orders, make charging and vehicles accessible to households that need help upfront, and protect farm incomes directly when trade retaliation hits.</p>
 <p>I want workers here to keep the capacity to build what we need, and I want the people who mine the materials and build the batteries elsewhere to have the right to organize and work safely, too. A company’s flag tells you very little about who calls the shots on its factory floor.</p>
 </div>
+
+<section id="timeline" class="analysis-section ev-timeline" tabindex="-1" aria-labelledby="timeline-heading">
+<h2 id="timeline-heading">Timeline</h2>
+<ol>
+<li><time datetime="2024-10">October 2024</time> Canada began collecting its surtax on covered China-origin EVs. <a class="cite" href="#source-surtax">[9]</a></li>
+<li><time datetime="2026-01">January 2026</time> Canada and China announced a preliminary trade arrangement. <a class="cite" href="#source-deal">[10]</a></li>
+<li><time datetime="2026-02-28">February 28, 2026</time> The U.S. and Israel attacked Iran. Shipping disruptions contributed to a spring energy-price shock. <a class="cite" href="#source-fuel">[1]</a></li>
+<li><time datetime="2026-03-01">March 1, 2026</time> The EV import permit system replaced the surtax. <a class="cite" href="#source-notice">[11]</a></li>
+<li><time datetime="2026-11-09">November 9, 2026</time> Stellantis announced an agreement to sell the idled Brampton assembly plant, subject to closing conditions. <a class="cite" href="#source-sale">[17]</a></li>
+<li><time datetime="2026-11-27">November 27, 2026</time> Reporting cutoff for the paper’s import quota figures. <a class="cite" href="#source-util">[12]</a></li>
+</ol>
+</section>
 
 <section class="analysis-section" id="quota" tabindex="-1">
 <h2>A tariff cut with a gate</h2>
@@ -84,9 +95,8 @@
 <p>Reported use was 16,306 of the 49,000 slots, or 33.3% of the March 2026–February 2027 ceiling at that cutoff. The second window had 33,397 slots available, including 8,897 unused slots brought forward. In the first window there were 7,805 battery EVs in the lower import-price band. The partial second window had nine, and most units reported in that window were non-plug-in hybrids. That tells us which vehicles the agency counted against the quota. To know what drivers gained, we would need the prices people actually paid and the cars they could actually buy.</p>
 <h3>The case for cheaper imports</h3>
 <p>If a lower-priced vehicle arrives sooner, a driver may be able to switch earlier. Competition can also put pressure on incumbents’ prices. Strict content or access conditions could delay supply and let protected firms capture the benefit. Compare what people actually pay and can buy with what happens to jobs, wages, worker voice and the public return on investment.</p>
-<p class="note"><a href="#quota-data">Explore monthly counts and the quota schedule</a> below. Purchase incentives, vehicle rules and Clean Fuel Regulations credits are separate mechanisms. Quota use cannot identify credit recipients. <span class="cite">[<a href="#source-evap">7</a>, <a href="#source-auto">26</a>, <a href="#source-fuelrules">25</a>]</span></p>
+<p class="note"><a href="#quota-data">Explore monthly counts and the quota schedule</a>. Purchase incentives, vehicle rules and Clean Fuel Regulations credits are separate mechanisms. Quota use cannot identify credit recipients. <span class="cite">[<a href="#source-evap">7</a>, <a href="#source-auto">26</a>, <a href="#source-fuelrules">25</a>]</span></p>
 <p>Workers in Canada, Mexico and elsewhere have an interest in knowing who can organize, who is paid fairly and who is left with the costs of extraction. Trade rules can help enforce those rights. The country on the label cannot do that work for us.</p>
-<div class="analysis-tool" id="quota-tool"></div>
 </section>
 <section class="analysis-section" id="energy" tabindex="-1">
 <h2 id="energy-title">What gasoline dependence costs</h2>
@@ -100,22 +110,16 @@
 
 <p>Canada exports crude, and we’re still paying for a shipping shock halfway around the world. <a href="https://cer-rec.gc.ca/en/data-analysis/energy-markets/market-snapshots/2026/market-snapshot-canadas-federally-regulated-energy-system-by-the-numbers.html">The Canada Energy Regulator documents the trade flows.</a> How much independence does that buy at the pump? Clean power and a bus that comes after your shift give people ways to use less oil in the first place.</p>
 <p>One piece of that change is visible in vehicle registrations. You can see what share of new registrations were battery-electric vehicles or plug-in hybrids. If a better bus lets someone get to work without buying a car, that trip never shows up here.</p>
-<div class="analysis-tool" id="registration-tool"></div>
 </section>
 <section class="analysis-section" id="household" tabindex="-1">
 <h2>The household cost of switching</h2>
 <p>Manitoba’s hydro rate gives some drivers a cheaper way to power a vehicle. The purchase price still comes first. If you’re a renter without a plug and the bus stops running before your shift ends, what are you supposed to do? A policy that funds charging only where people already have a driveway misses part of the problem.</p>
-<p>Try moving home charging from 90% to zero and leaving everything else alone. At these prices, the same car takes longer to pay back the extra purchase cost. Neither driver can hand a dealer ten years of fuel savings today. That’s why I want upfront help, chargers where renters actually park, and a reliable bus for the person who can’t afford either car.</p>
-<details class="ev-tool-panel ev-calculator" data-ev-disclosure data-calculator open>
-  <summary>Ten-year cost calculator</summary>
-  <div class="analysis-tool" id="household-tool"></div>
-  <p class="ev-fallback">The calculator needs JavaScript. Read the <a href="#methods">assumptions and sources</a>.</p>
-</details>
+<p>In the <a href="#calculator">cost calculator</a>, try moving home charging from 90% to zero and leaving everything else alone. At these prices, the same car takes longer to pay back the extra purchase cost. Neither driver can hand a dealer ten years of fuel savings today. That’s why I want upfront help, chargers where renters actually park, and a reliable bus for the person who can’t afford either car.</p>
 </section>
 <section class="analysis-section" id="industry" tabindex="-1">
 <h2>Who builds the green economy?</h2>
 <p>In 2024, the Parliamentary Budget Officer estimated up to $52.5 billion in federal and provincial capital and operating support for the EV supply-chain projects it studied, alongside $46.1 billion in announced private capital investment. The first figure is an estimate of support and the second is what companies announced they would invest. Neither tells us how much had changed hands. If the public takes on the risk, why should the company alone decide whether the plant stays open? <span class="cite">[<a href="#source-pbo">16</a>]</span></p>
-<p class="note">The payroll figures below count jobs across auto manufacturing, including work on gasoline vehicles. Average weekly earnings include overtime. In a separate 2025 Labour Force Survey series, union coverage was 21.6% in all manufacturing and 30.6% across all industries. The coverage series does not measure an auto-sector wage premium. <span class="cite">[<a href="#source-payroll">14</a>, <a href="#source-union">15</a>]</span></p>
+<p class="note">The payroll series counts jobs across auto manufacturing, including work on gasoline vehicles. Average weekly earnings include overtime. In a separate 2025 Labour Force Survey series, union coverage was 21.6% in all manufacturing and 30.6% across all industries. The coverage series does not measure an auto-sector wage premium. <span class="cite">[<a href="#source-payroll">14</a>, <a href="#source-union">15</a>]</span></p>
 <h3>Winnipeg can already build the bus</h3>
 <p>NFI opened New Flyer’s Customer Acceptance and Delivery facility in March 2026. The company reported a 60,000-square-foot expansion, more than 250 jobs and a projected increase in annual production of up to 240 equivalent units. An agency still has to order those buses and put them on a route. Public orders can specify the service, parts, training and repairs people need. <span class="cite">[<a href="#source-nfi">19</a>, <a href="#source-nfiCapacity">29</a>]</span></p>
 <h3>What the country of origin can tell us</h3>
@@ -126,8 +130,7 @@
 <p>There’s a question to ask before the battery gets anywhere near an assembly plant. Lithium, nickel, cobalt and graphite are used in batteries. None of the four is a rare earth. Some EV motors use magnets made with rare earths such as neodymium. Either way, I want to know where the materials come from and how the people who produce them are treated. <span class="cite">[<a href="#source-battery-materials">31</a>]</span></p>
 <p>In 2016, Amnesty International and African Resources Watch documented adults and children working without basic protective gear at artisanal cobalt sites they studied in the Democratic Republic of the Congo. A separate 2023 investigation by Amnesty and the Congolese group IBGDH documented forced evictions tied to specific industrial copper and cobalt projects around Kolwezi. These findings concern the sites investigated. I want working conditions and community impacts checked mine by mine. <span class="cite">[<a href="#source-cobalt-work">32</a>, <a href="#source-mine-communities">33</a>]</span></p>
 <p>This is the danger I mean when I talk about a labour aristocracy. If Canada wins cheaper cars or better jobs by shifting unsafe work, pollution and weaker bargaining power onto workers and communities in the Global South, then we’ve made others pay for our gains. I want people at the mine to have the same right to organize and work safely as people at the assembly plant.</p>
-<p><a href="#payroll-data">Explore the employment and labour data</a> below.</p>
-<div class="analysis-tool" id="industry-tool"></div>
+<p><a href="#payroll-data">Explore the employment and labour data</a>.</p>
 </section>
 <section class="analysis-section" id="blueprint" tabindex="-1">
 <h2>What a worker-first transition would require</h2>
@@ -154,6 +157,23 @@
 </div>
 <p><strong>Before Ottawa renews a deal,</strong> publish what firms delivered, what people paid, who could bargain, how much fuel use changed and where the extra power came from.</p>
 </section>
+<section id="interactive-tools" class="analysis-section" tabindex="-1" aria-labelledby="interactive-tools-heading">
+<h2 id="interactive-tools-heading">Interactive tools</h2>
+<details class="ev-tool-panel ev-toolkit" data-ev-disclosure data-calculator open>
+<summary>Explore the calculator and evidence</summary>
+<div class="ev-toolkit-body">
+<div class="analysis-tool" id="household-tool"></div>
+  <p class="ev-fallback">The calculator needs JavaScript. Read the <a href="#methods">assumptions and sources</a>.</p>
+<div class="analysis-tool" id="registration-tool"></div>
+<div class="analysis-tool" id="quota-tool"></div>
+<div class="analysis-tool" id="industry-tool"></div>
+<details class="ev-tool-panel analysis-tool" data-ev-disclosure>
+<summary>Evidence files and dates</summary>
+<div id="data-tool"></div>
+</details>
+</div>
+</details>
+</section>
 <section class="analysis-section" id="methods" tabindex="-1">
 
 <h2>Methods and sources</h2>
@@ -173,10 +193,6 @@
 <p><strong>Imports.</strong> Global Affairs Canada publishes separate reporting windows. This edition keeps the November 27, 2026, 15:00 ET data archived in the project and links to the agency’s rolling report. Later reports may differ. The quota ceilings, permits, vehicles counted towards utilization, retail sales and vehicle registrations answer different questions. <span class="cite">[<a href="#source-notice">11</a>, <a href="#source-util">12</a>]</span></p>
 <p><strong>Claims and sources.</strong> The public statistical series describe measured outcomes. The Brampton accounts and Winnipeg capacity claim are company and union statements, identified as such. The household outputs and the reserve slot arithmetic are calculated examples. The policy choices and their tests are my analysis.</p>
 
-<details class="ev-tool-panel analysis-tool" data-ev-disclosure>
-<summary>Evidence files and dates</summary>
-<div id="data-tool"></div>
-</details>
 <h3>References</h3>
 <ol class="reference-list"><li id="source-fuel"><a href="https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026010/article/00004-eng.htm">Statistics Canada · Spring 2026 energy-price shock</a><br>Context for the effects of disrupted energy shipping.</li><li id="source-prices"><a href="https://www150.statcan.gc.ca/n1/daily-quotidien/261116/dq261116a-eng.htm">Statistics Canada · Consumer Price Index, October 2026</a><br>Canadian gasoline prices and the year-over-year base effect.</li><li id="source-power"><a href="https://www.hydro.mb.ca/articles/2026/01/the-energy-transition-building-for-the-future/">Manitoba Hydro · The energy transition</a><br>Hydroelectric generation and electricity’s share of energy use.</li><li id="source-rates"><a href="https://www.hydro.mb.ca/account/rates/residential/">Manitoba Hydro · Residential rates</a><br>Manitoba standard residential energy charge. The model preserves its January 2026 input.</li><li id="source-gas"><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000101">Statistics Canada · Table 18-10-0001-01</a><br>Monthly Winnipeg prices for regular unleaded gasoline.</li><li id="source-reg"><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2010002501">Statistics Canada · Table 20-10-0025-01</a><br>New vehicle registrations by fuel type and geography.</li><li id="source-evap"><a href="https://tc.canada.ca/en/road-transportation/innovative-technologies/electric-vehicles/electric-vehicle-affordability-program/overview">Transport Canada · EV Affordability Program</a><br>Federal point-of-sale assistance and program eligibility.</li><li id="source-mb"><a href="https://www.gov.mb.ca/lowercosts/evrebate/index.html">Government of Manitoba · Electric Vehicle Rebate</a><br>Provincial rebate and separate process.</li><li id="source-surtax"><a href="https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn24-32-eng.html">CBSA · China Surtax Order, Customs Notice 24-32</a><br>Historical 100% surtax and its coverage.</li><li id="source-deal"><a href="https://www.international.gc.ca/news-nouvelles/2026/2026-01-16-china-chine.aspx?lang=eng">Global Affairs Canada · Canada–China joint arrangement</a><br>January 2026 commitments on EVs and agricultural access.</li><li id="source-notice"><a href="https://www.international.gc.ca/trade-commerce/controls-controles/notices-avis/1168.aspx?lang=eng">Global Affairs Canada · Notice to Importers 1168</a><br>Origin, covered products, quota periods and shipment permits.</li><li id="source-util"><a href="https://www.eics-scei.gc.ca/report-rapport/Imports_of_electric_vehicles_from_China.htm">Global Affairs Canada · EV quota utilization</a><br>Rolling report. The paper reproduces the project’s November 27, 2026, 15:00 ET capture.</li><li id="source-reserve"><a href="https://ised-isde.canada.ca/site/ised/en/parliamentary-committee-briefing-materials/appearance-standing-committee-industry-and-technology-indu-minister-industry-and-minister-0">ISED · Parliamentary briefing on the EV quota</a><br>Reserve anchors and thresholds used in the published model.</li><li id="source-payroll"><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410022002">Statistics Canada · Tables 14-10-0220-01 and 14-10-0220-02</a><br>Monthly payroll and average weekly earnings in three industries.</li><li id="source-union"><a href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410013201">Statistics Canada · Table 14-10-0132-01</a><br>Union coverage for Canadian employees across industries.</li><li id="source-pbo"><a href="https://www.pbo-dpb.ca/en/additional-analyses--analyses-complementaires/BLOG-2425-004--tallying-government-support-ev-investment-in-canada--bilan-aide-gouvernementale-investissement-dans-ve-canada">Parliamentary Budget Officer · Tallying government support</a><br>2024 costing of a defined set of EV supply-chain projects.</li><li id="source-sale"><a href="https://www.sec.gov/Archives/edgar/data/1605484/000160548426000099/a99111092026_stla.htm">Stellantis · November 9 Brampton announcement</a><br>Company filing announcing a signed sale agreement subject to closing conditions.</li><li id="source-unifor"><a href="https://autotalks.uniforautohub.ca/update_on_four_party_meetings_and_resumption_of_contract_negotiations">Unifor · November 27 bargaining update</a><br>Union account of its demands for Brampton and the bargaining process.</li><li id="source-nfi"><a href="https://www.nfigroup.com/news-releases/news-release-details/nfi-group-hosts-ribbon-cutting-ceremony-officially-open-new">NFI Group · Winnipeg facility opening</a><br>Company announcement of the facility opening.</li><li id="source-cusma"><a href="https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/auto.aspx?lang=eng">Global Affairs Canada · CUSMA automotive rules</a><br>Regional value-content rules for vehicle preferences.</li><li id="source-labour"><a href="https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/labour-travail.aspx?lang=eng">Global Affairs Canada · CUSMA labour provisions</a><br>Labour chapter and rapid-response mechanisms in covered cases.</li><li id="source-eu"><a href="https://trade.ec.europa.eu/access-to-markets/en/news/eu-commission-imposes-countervailing-duties-imports-battery-electric-vehicles-bevs-china">European Commission · Countervailing duties on China-origin battery EVs</a><br>Official summary of Implementing Regulation 2024/2754 and the investigation findings.</li><li id="source-destatis"><a href="https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/08/PD26_N057_42.html">Destatis · German automotive employment, first half of 2026</a><br>Employment in establishments with 50 or more workers.</li><li id="source-orders"><a href="https://www.hydro.mb.ca/corporate/planning/">Manitoba Hydro · Electricity supply planning</a><br>Electricity demand and supply planning context.</li><li id="source-fuelrules"><a href="https://laws-lois.justice.gc.ca/eng/regulations/SOR-2022-140/">Justice Canada · Clean Fuel Regulations</a><br>A separate regulatory credit system.</li><li id="source-auto"><a href="https://www.canada.ca/en/innovation-science-economic-development/news/2026/02/prime-minister-carney-unveils-canadas-new-automotive-strategy-to-protect-jobs-and-position-our-country-as-a-global-leader-in-next-generation-vehicl.html">ISED · February 2026 automotive strategy</a><br>Federal strategy, including plans concerning vehicle rules.</li><li id="source-consult"><a href="https://international.canada.ca/en/global-affairs/consultations/trade/2026-04-07-electric-vehicules">Global Affairs Canada · Quota allocation consultation</a><br>Consultation on the quota’s future administration.</li><li id="source-tax"><a href="https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate.html">Canada Revenue Agency · Sales taxes by province</a><br>Manitoba’s GST and retail sales tax rates.</li><li id="source-nfiCapacity"><a href="https://ir.nfigroup.com/static-files/16479b49-e5ec-4155-9e90-79712cdc5047#page=23">NFI Group · 2026 annual meeting presentation, slide 23</a><br>Company estimates of the Winnipeg expansion, jobs and additional capacity.</li><li id="source-lobby"><a href="https://international.canada.ca/en/global-affairs/corporate/transparency/briefing-documents/parliamentary-committee/2024-10-21-ciit">Global Affairs Canada · 2024 committee briefing</a><br>Industry organizations’ requests to match the U.S. tariff rate.</li>
 <li id="source-battery-materials"><a href="https://www.energy.gov/sites/default/files/2023-05/2023-critical-materials-assessment.pdf">U.S. Department of Energy · 2023 Critical Materials Assessment</a><br>Materials used in EV batteries and in permanent-magnet motors.</li>
@@ -216,5 +232,5 @@
       </details>
   </nav>
 </footer>
-<script src="../../assets/ev-disclosures.js"></script>
+<script src="./reading-layout.js"></script>
 </body></html>

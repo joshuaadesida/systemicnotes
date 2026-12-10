@@ -1,0 +1,8 @@
+.ev-timeline ol { padding-inline-start:1.3rem; margin-block:.75rem 0; }
+.ev-timeline li { padding-block:.26rem; }
+.ev-timeline time { font-weight:700; margin-inline-end:.28rem; }
+.ev-toolkit { margin-block:1rem 1.5rem; }
+.ev-toolkit-body { border-inline-start:2px solid #aec0b0; padding-inline-start:clamp(.3rem,1.3vw,.8rem); }
+.ev-toolkit .analysis-tool { margin: .8rem 0; }
+.ev-toolkit summary:focus-visible { outline-offset:2px; }
+#interactive-tools [id] { scroll-margin-top:4rem; }
