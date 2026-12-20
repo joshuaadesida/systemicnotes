@@ -46,14 +46,14 @@
 <body>
   <a class="skip" href="#main">Skip to main content</a>
 <!-- SystemicNotes interior navigation -->
-<div class="sn-site-bar">
+<div class="sn-site-bar" id="top" tabindex="-1">
   <nav class="sn-site-nav" aria-label="SystemicNotes">
     <a href="./" aria-current="page">Home</a>
       <details>
         <summary>Policy Papers</summary>
         <ul class="sn-site-menu">
           <li><a href="keep-the-water-running/">Keep the Water Running</a></li>
-          <li><a href="canada-ev-industrial-strategy/policy/">Canada’s EV Transition</a></li>
+          <li><a href="canada-ev-industrial-strategy/policy/" aria-label="Canada’s EV Transition, policy paper">Canada’s EV Transition</a></li>
         </ul>
       </details>
       <details>
@@ -61,7 +61,7 @@
         <ul class="sn-site-menu">
           <li><a href="winnipeg-housing-zoning-simulator/">Winnipeg Housing &amp; Zoning Reform Simulator</a></li>
           <li><a href="first-nations-infrastructure-tracker/">First Nations Infrastructure, Water &amp; Capital Gap Tracker</a></li>
-          <li><a href="canada-ev-industrial-strategy/">Canada’s EV Transition</a></li>
+          <li><a href="canada-ev-industrial-strategy/" aria-label="Canada’s EV Transition, interactive project">Canada’s EV Transition</a></li>
         </ul>
       </details>
       <details>
@@ -74,7 +74,7 @@
   </nav>
 </div>
 <!-- End SystemicNotes interior navigation -->
-  <header class="hero sn-masthead sn-home" id="top">
+  <header class="hero sn-masthead sn-home">
     <div class="wrap hero-inner">
         <div>
           <p class="byline">By Joshua Adesida</p>
@@ -92,11 +92,13 @@
           <h3><a href="./keep-the-water-running/">Keep the Water Running&nbsp;<span aria-hidden="true">→</span></a></h3>
           <p class="meta">SystemicNotes · <time datetime="2026-12">December 2026</time></p>
           <p>First Nations people have a right to safe drinking water. Canada’s failure to secure it for families who have spent years under an advisory is a moral failure. Someone gets to decide which needs are urgent. Someone else has to wait.</p>
+          <a class="companion" href="./first-nations-infrastructure-tracker/#explore"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="m2 5 6-2 8 3 6-2v15l-6 2-8-3-6 2zM8 3v15M16 6v15"/></svg><span>Explore the Manitoba infrastructure map</span></a>
         </article>
         <article class="essay">
-          <h3><a href="./canada-ev-industrial-strategy/policy/">Canada’s EV Transition&nbsp;<span aria-hidden="true">→</span></a></h3>
+          <h3><a href="./canada-ev-industrial-strategy/policy/" aria-label="Canada’s EV Transition, policy paper">Canada’s EV Transition&nbsp;<span aria-hidden="true">→</span></a></h3>
           <p class="meta">Green industrial strategy vs. free-trade offshoring</p>
           <p>Say Ottawa helps an automaker build a plant. A few years later the company wants to move production. Who gets to make that call? The people whose taxes helped pay for the plant have money in it. The workers have their livelihoods in it.</p>
+          <a class="companion" href="./canada-ev-industrial-strategy/#calculator"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 7h8M8 12h1m3 0h.1m3 0h1M8 16h1m3 0h.1m3 0h1"/></svg><span>Compare gas and electric car costs</span></a>
         </article>
       </div>
     </section>
@@ -106,7 +108,7 @@
         <article class="project">
           <a class="project-entry" href="./winnipeg-housing-zoning-simulator/" aria-labelledby="winnipeg-title">
             <img src="./assets/winnipeg-orbital.webp" width="1120" height="450" alt="Oblique view from orbit of Winnipeg’s street grid and the winding Red and Assiniboine rivers." loading="lazy" decoding="async">
-            <h3 id="winnipeg-title">Winnipeg Housing &amp; Zoning Reform Simulator&nbsp;<span aria-hidden="true">↗</span></h3>
+            <h3 id="winnipeg-title">Winnipeg Housing &amp; Zoning Reform Simulator&nbsp;<span aria-hidden="true">→</span></h3>
           </a>
           <div class="body">
             <p class="meta">SystemicNotes · Interactive policy research</p>
@@ -118,7 +120,7 @@
         <article class="project">
           <a class="project-entry" href="./first-nations-infrastructure-tracker/" aria-labelledby="tracker-title">
             <img class="bloodvein-card-photo" src="./assets/bloodvein-river-2003.jpg" width="1120" height="840" alt="Buildings and roads at Bloodvein First Nation beside the wooded channels of the Bloodvein River." loading="lazy" decoding="async">
-            <h3 id="tracker-title">First Nations Infrastructure, Water &amp; Capital Gap Tracker&nbsp;<span aria-hidden="true">↗</span></h3>
+            <h3 id="tracker-title">First Nations Infrastructure, Water &amp; Capital Gap Tracker&nbsp;<span aria-hidden="true">→</span></h3>
           </a>
           <div class="body">
             <p class="meta">SystemicNotes · Interactive policy research</p>
@@ -130,7 +132,7 @@
         <article class="project">
           <a class="project-entry" href="./canada-ev-industrial-strategy/" aria-labelledby="ev-title">
             <img class="ev-cover" src="./canada-ev-industrial-strategy/brampton-assembly-2016.png" width="1200" height="675" alt="Two Dodge cars on the Brampton assembly line beneath a Canadian flag." loading="lazy" decoding="async">
-            <h3 id="ev-title">Canada’s EV Transition&nbsp;<span aria-hidden="true">↗</span></h3>
+            <h3 id="ev-title">Canada’s EV Transition<span class="visually-hidden">, interactive project</span>&nbsp;<span aria-hidden="true">→</span></h3>
           </a>
           <div class="body">
             <p class="meta">SystemicNotes · Interactive policy research</p>
@@ -170,7 +172,7 @@
         <summary>Policy Papers</summary>
         <ul class="sn-site-menu">
           <li><a href="keep-the-water-running/">Keep the Water Running</a></li>
-          <li><a href="canada-ev-industrial-strategy/policy/">Canada’s EV Transition</a></li>
+          <li><a href="canada-ev-industrial-strategy/policy/" aria-label="Canada’s EV Transition, policy paper">Canada’s EV Transition</a></li>
         </ul>
       </details>
       <details>
@@ -178,7 +180,7 @@
         <ul class="sn-site-menu">
           <li><a href="winnipeg-housing-zoning-simulator/">Winnipeg Housing &amp; Zoning Reform Simulator</a></li>
           <li><a href="first-nations-infrastructure-tracker/">First Nations Infrastructure, Water &amp; Capital Gap Tracker</a></li>
-          <li><a href="canada-ev-industrial-strategy/">Canada’s EV Transition</a></li>
+          <li><a href="canada-ev-industrial-strategy/" aria-label="Canada’s EV Transition, interactive project">Canada’s EV Transition</a></li>
         </ul>
       </details>
       <details>
