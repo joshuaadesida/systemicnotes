@@ -16,9 +16,15 @@
     }
   });
 
-  document.addEventListener('focusin', event => {
+  // Safari can move focus to a surrounding container on pointer-down, before
+  // the clicked link dispatches its click. Closing here on every focusin
+  // would hide the link and cancel navigation. Only dismiss for keyboard Tab
+  // navigation after focus has actually moved; outside clicks and Escape
+  // still dismiss the open menu.
+  document.addEventListener('keyup', event => {
+    if (event.key !== 'Tab') return;
     for (const menu of menus) {
-      if (menu.open && !menu.contains(event.target)) menu.open = false;
+      if (menu.open && !menu.contains(document.activeElement)) menu.open = false;
     }
   });
 
