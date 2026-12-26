@@ -165,6 +165,7 @@ function wrapMapLabel(name) {
 function positionMapLabel() {
   const label = get("map-label");
   label.replaceChildren();
+  hideCoveredPlaces();
   const feature = featureByBand.get(state.selected);
   if (!feature) return;
   const [x, y] = project(feature.geometry.coordinates);
@@ -187,6 +188,17 @@ function positionMapLabel() {
     text.append(span);
   }
   label.append(text);
+  hideCoveredPlaces(text);
+}
+
+// The selected Nation's name wins where it would print over a town, lake or province.
+function hideCoveredPlaces(text) {
+  const box = text?.getBoundingClientRect();
+  for (const place of get("map-context").querySelectorAll("text")) {
+    const other = place.getBoundingClientRect();
+    const covered = box && other.left < box.right && other.right > box.left && other.top < box.bottom && other.bottom > box.top;
+    place.style.visibility = covered ? "hidden" : "";
+  }
 }
 
 function resetView() {

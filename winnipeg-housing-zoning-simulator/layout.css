@@ -1,0 +1,33 @@
+/* Page layout on top of the built simulator. Kept separate so a rebuild does not remove it. */
+
+/* The tool starts higher on the page. */
+.hero-copy { padding-block:clamp(1.25rem,2.6vw,2.25rem); }
+.hero-copy h1 { font-size:clamp(3rem,5.6vw,5rem); }
+.hero-copy p { margin-top:1rem; }
+.hero-actions { margin-top:1.1rem; }
+.hero-link { min-height:44px; }
+
+/* Results sit directly above the controls that change them. */
+.simulation { display:flex; flex-direction:column; padding-top:clamp(1.75rem,3vw,2.5rem); }
+.simulation > * { order:3; }
+.simulation > .section-heading, .simulation > .section-lede { order:0; }
+.simulation > .metric-grid { order:1; margin-top:1.25rem; }
+.simulation > .workspace { order:2; margin-top:.75rem; }
+
+/* Nothing on the page is set below 12 px. */
+.control-note, .metric-grid small, .toggle-copy > span, .eyebrow, .hero-kicker, .map-credit, .legend { font-size:.75rem; }
+.source-link, .interpretation a { min-height:24px; }
+
+@media (max-width:47.5rem) {
+  .hero-copy { padding-block:1rem 1.1rem; }
+  .hero-copy h1 { font-size:clamp(2.6rem,12.6vw,3.6rem); }
+  .simulation > .metric-grid {
+    position:sticky; top:0; z-index:6; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.35rem;
+    margin-inline:-.75rem; padding:.45rem .75rem; background:#f7f8f4; box-shadow:0 .5rem .5rem -.5rem #12291940;
+  }
+  .metric-grid article { display:flex; flex-direction:column; justify-content:space-between; align-items:stretch; padding:.45rem .5rem; }
+  .metric-grid article svg, .metric-grid small { display:none; }
+  .metric-grid article > span { font-size:.75rem; line-height:1.25; }
+  .metric-grid strong { margin:.2rem 0 0; font-size:clamp(.95rem,4.4vw,1.35rem); letter-spacing:-.03em; }
+  .workspace label.slider, .controls { scroll-margin-top:6rem; }
+}

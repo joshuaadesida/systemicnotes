@@ -83,7 +83,7 @@ h1 { font-size: clamp(1.9rem, 3.45vw, 3.25rem); margin-block: .3rem .5rem; font-
 .workspace { display: grid; grid-template-columns: minmax(0, 1.86fr) minmax(290px, 1fr); gap: 14px; align-items: start; }
 .panel { background: white; border: 1px solid var(--line); border-radius: 11px; min-width: 0; }
 .map-panel { overflow: hidden; }
-.map-controls { display: grid; grid-template-columns: minmax(0, 1.14fr) minmax(0, 1.24fr) minmax(0, 1fr) minmax(0, 1fr); gap: .65rem; padding: .85rem .9rem .5rem; }
+.map-controls { display: grid; grid-template-columns: minmax(0, 1.18fr) minmax(0, 1.42fr) minmax(0, .95fr) minmax(0, .95fr); gap: .65rem; padding: .85rem .9rem .5rem; }
 label { display: block; font-size: .875rem; font-weight: 650; }
 input[type="search"], select { width: 100%; min-width: 0; min-height: 42px; display: block; margin-top: .22rem; padding: .46rem .6rem; border: 1px solid #839581; background-color: #fff; border-radius: 6px; color: var(--ink); font-weight: 475; }
 select { appearance: none; padding-right: 1.6rem; background-image: linear-gradient(45deg, transparent 50%, #456149 50%), linear-gradient(135deg, #456149 50%, transparent 50%); background-position: calc(100% - 15px) 55%, calc(100% - 10px) 55%; background-size: 5px 5px; background-repeat: no-repeat; }
@@ -281,4 +281,15 @@ footer span:first-child { color: var(--ink); font-weight: 700; }
   .sn-tracker .hero-content { gap:.75rem; padding-block:1.3rem .7rem; }
   .tracker-masthead .tracker-brand { justify-self:start; width:min(76%,17rem); }
   .tracker-section-nav { row-gap:0; }
+}
+
+/* Small screens: emblem beside the byline, as on the other pages, and no stray card. */
+@media (max-width:760px) {
+  .tracker-masthead .hero-content { position:relative; }
+  .tracker-masthead .hero .eyebrow { display:flex; align-items:center; min-height:2.55rem; padding-inline-end:4.75rem; }
+  .tracker-masthead .tracker-brand { position:absolute; top:.95rem; right:0; width:4.25rem; aspect-ratio:630 / 471; overflow:hidden; }
+  .tracker-masthead .tracker-brand img { width:213.3333%; max-width:none; transform:translateX(-4.55%); }
+}
+@media (max-width:28rem) {
+  .metrics .metric:last-child { grid-column:1 / -1; }
 }

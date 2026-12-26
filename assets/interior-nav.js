@@ -31,3 +31,11 @@
     open.querySelector('summary').focus();
   });
 })();
+
+// Lists marked data-open-when-wide stay open beside the text and start closed on phones.
+for (const list of document.querySelectorAll('details[data-open-when-wide]')) {
+  const wide = matchMedia(`(min-width:${list.dataset.openWhenWide})`);
+  const fit = () => { list.open = wide.matches; };
+  wide.addEventListener('change', fit);
+  fit();
+}

@@ -15,3 +15,23 @@
     }
   });
 })();
+
+// The calculator is drawn after the page loads, so a link such as #calculator needs a second look.
+(() => {
+  if (location.hash.length < 2 || document.querySelector('.paper-contents')) return;
+  const id = decodeURIComponent(location.hash.slice(1));
+  const started = performance.now();
+  let stopped = false;
+  for (const event of ['wheel', 'pointerdown', 'touchstart', 'keydown']) {
+    addEventListener(event, () => { stopped = true; }, { once: true, passive: true });
+  }
+  const settle = () => {
+    if (stopped || performance.now() - started > 2500) return;
+    const target = document.getElementById(id);
+    if (target && Math.abs(target.getBoundingClientRect().top - 16) > 20) {
+      target.scrollIntoView({ block: 'start', behavior: 'instant' });
+    }
+    setTimeout(settle, 150);
+  };
+  settle();
+})();

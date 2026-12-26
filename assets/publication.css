@@ -82,3 +82,11 @@ h3 a:is(:hover,:focus-visible),.project-entry:is(:hover,:focus-visible) h3 { tex
   .essay > p:not(.meta),.body > p:last-child { font-size:1.02rem }
   .meta { margin:.45rem 0 .6rem }
 }
+/* About me */
+.byline a { text-decoration:none }
+.byline a:hover,.byline a:focus-visible { text-decoration:underline; text-underline-offset:.3em }
+.about { padding-top:.9rem; padding-bottom:1.75rem }
+.about .essay > p:not(.meta) + p { margin-top:.85rem }
+.about-links h3 { font-size:clamp(1.35rem,2vw,1.6rem); margin-bottom:.6rem }
+.about-elsewhere { display:flex; flex-wrap:wrap; gap:0 1.5rem }
+.about-elsewhere .source { margin-top:0 }

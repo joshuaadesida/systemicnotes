@@ -1,11 +1,12 @@
 <!doctype html>
-<html lang="en-CA">
+<html lang="en-CA" data-scene="simulator">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#1d3325">
     <meta name="author" content="Joshua Adesida">
     <meta name="description" content="An interactive SystemicNotes project about Winnipeg's zoning reform, the limits of a supply scenario, and the case for public housing.">
-    <link rel="icon" type="image/png" href="../assets/systemicnotes-emblem.png">
+    <link rel="icon" type="image/png" href="../assets/systemicnotes-emblem-small.png">
     <link rel="canonical" href="https://joshuaadesida.github.io/systemicnotes/winnipeg-housing-zoning-simulator/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="SystemicNotes">
@@ -28,9 +29,11 @@
     <link rel="stylesheet" crossorigin href="./index-DCiOnCAe.css">
     <link rel="stylesheet" href="../assets/masthead.css">
   <link rel="stylesheet" href="../assets/interior-nav.css">
+  <link rel="stylesheet" href="./layout.css">
   <script defer src="../assets/interior-nav.js"></script>
+<link rel="stylesheet" href="../assets/scenes.css">
 </head>
-  <body>
+  <body style="--sn-nav-width:min(1360px,100% - 96px)">
     <a class="skip" href="#simulator">Skip to the simulator</a>
 <!-- SystemicNotes interior navigation -->
 <div class="sn-site-bar" id="top" tabindex="-1">
@@ -48,7 +51,7 @@
         <ul class="sn-site-menu">
           <li><a href="./" aria-current="page">Winnipeg Housing &amp; Zoning Reform Simulator</a></li>
           <li><a href="../first-nations-infrastructure-tracker/">First Nations Infrastructure, Water &amp; Capital Gap Tracker</a></li>
-          <li><a href="../canada-ev-industrial-strategy/" aria-label="Canada’s EV Transition, interactive project">Canada’s EV Transition</a></li>
+          <li><a href="../canada-ev-industrial-strategy/">EV Cost Calculator and Data</a></li>
         </ul>
       </details>
       <details>
@@ -58,6 +61,7 @@
           <li><a href="../writing/rituals-of-ownership/">Rituals of Ownership</a></li>
         </ul>
       </details>
+    <a class="sn-about" href="../#about">About</a>
   </nav>
 </div>
 <!-- End SystemicNotes interior navigation -->
@@ -65,7 +69,7 @@
     <noscript>Enable JavaScript to use the zoning simulator.</noscript>
   <div class="sn-page-links"><a href="../#projects">All projects</a><a class="sn-up" href="#top">Back to top ↑</a></div>
   <footer class="sn-site-footer">
-  <div class="sn-footer-signature"><img src="../assets/systemicnotes-emblem.png" width="700" height="608" alt=""><span>Joshua Adesida</span></div>
+  <div class="sn-footer-signature"><img src="../assets/systemicnotes-emblem-small.png" width="180" height="156" alt=""><a href="../#about" aria-label="About Joshua Adesida">Joshua Adesida</a></div>
   <nav class="sn-site-nav" aria-label="SystemicNotes footer">
     <a href="../">Home</a>
       <details>
@@ -80,7 +84,7 @@
         <ul class="sn-site-menu">
           <li><a href="./" aria-current="page">Winnipeg Housing &amp; Zoning Reform Simulator</a></li>
           <li><a href="../first-nations-infrastructure-tracker/">First Nations Infrastructure, Water &amp; Capital Gap Tracker</a></li>
-          <li><a href="../canada-ev-industrial-strategy/" aria-label="Canada’s EV Transition, interactive project">Canada’s EV Transition</a></li>
+          <li><a href="../canada-ev-industrial-strategy/">EV Cost Calculator and Data</a></li>
         </ul>
       </details>
       <details>
@@ -90,6 +94,7 @@
           <li><a href="../writing/rituals-of-ownership/">Rituals of Ownership</a></li>
         </ul>
       </details>
+    <a class="sn-about" href="../#about">About</a>
   </nav>
 </footer>
 </body>
