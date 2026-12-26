@@ -37,11 +37,11 @@ html[data-scene="ev-policy"] { --sheet:#fafbf8; --scene:url(scenes/evpaper.svg);
   background:var(--scene) var(--sun-x) 100% / auto var(--land) no-repeat, var(--sun-disc), var(--sky);
 }
 
-/* The emblem now travels in the menu, so each page has room for its own place. */
+/* The rose travels in the menu, so each page has room for its own place. */
 html[data-scene] :is(.essay-emblem, .simulator-emblem, .tracker-brand, .ev-art, .water-home) { display:none }
 @media (min-width:53.01rem) {
   html[data-scene]:not([data-scene="home"]) .sn-site-bar .sn-site-nav > a:first-child::before {
-    content:""; width:2.35rem; height:2rem; margin-right:.3rem; background:url(systemicnotes-emblem-small.png) center / contain no-repeat;
+    content:""; width:2.1rem; height:2.1rem; margin-right:.4rem; background:url(systemicnotes-rose.webp) center / contain no-repeat;
   }
 }
 
