@@ -28,6 +28,9 @@ a:focus-visible,[tabindex="-1"]:focus-visible { outline:3px solid #974734; outli
 h1,h2,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:500; line-height:1.07; letter-spacing:-.036em }
 h1 { margin:.2rem 0 .55rem; font-size:clamp(3rem,8vw,6.65rem); letter-spacing:-.055em }
 h1 em { color:#c6dbc0; font-weight:inherit }
+.sn-motto { font:italic 500 clamp(1.4rem,2.05vw,1.72rem)/1.2 Georgia,"Times New Roman",serif; letter-spacing:-.015em; color:#ffd97f; margin-bottom:.5rem }
+.sn-home .intro { font-size:clamp(1.04rem,1.35vw,1.16rem) }
+@media (min-width:53.01rem) { .sn-home .intro span { display:block } }
 .intro { font-size:clamp(1.04rem,1.52vw,1.28rem); text-wrap:balance; line-height:1.42; color:#e3e7d7 }
 .sn-home-emblem { display:block; width:min(100%,17.5rem); aspect-ratio:698/497; overflow:hidden; justify-self:end }
 .sn-home-emblem img { display:block; width:192.55%; height:auto }
@@ -87,6 +90,7 @@ h3 a:is(:hover,:focus-visible),.project-entry:is(:hover,:focus-visible) h3 { tex
 .byline a:hover,.byline a:focus-visible { text-decoration:underline; text-underline-offset:.3em }
 .about { padding-top:.9rem; padding-bottom:1.75rem }
 .about .essay > p:not(.meta) + p { margin-top:.85rem }
-.about-links h3 { font-size:clamp(1.35rem,2vw,1.6rem); margin-bottom:.6rem }
+.about .essay h3 { font-size:clamp(1.35rem,2vw,1.6rem); margin-bottom:.6rem }
+.about .essay p + h3 { margin-top:1.5rem }
 .about-elsewhere { display:flex; flex-wrap:wrap; gap:0 1.5rem }
 .about-elsewhere .source { margin-top:0 }
