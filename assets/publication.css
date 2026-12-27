@@ -94,3 +94,9 @@ h3 a:is(:hover,:focus-visible),.project-entry:is(:hover,:focus-visible) h3 { tex
 .about .essay p + h3 { margin-top:1.5rem }
 .about-elsewhere { display:flex; flex-wrap:wrap; gap:0 1.5rem }
 .about-elsewhere .source { margin-top:0 }
+
+/* The newest essay, with its scene. */
+.essay-lead { display:grid; grid-template-columns:1fr 1fr; gap:clamp(1.25rem,3vw,2.5rem); align-items:center; margin-top:1.4rem; padding-bottom:1.6rem; border-bottom:1px solid var(--line) }
+.essay-lead img { display:block; width:100%; height:auto; border-radius:14px }
+.essay-lead p:not(.meta) { font-size:1.06rem; line-height:1.56; color:#283d34 }
+@media (max-width:44.999rem) { .essay-lead { grid-template-columns:1fr; gap:1rem; padding-bottom:1.35rem } }

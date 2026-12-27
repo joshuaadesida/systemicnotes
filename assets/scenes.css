@@ -24,6 +24,7 @@ html[data-scene="commons"]   { --sheet:#f6f9f6; --land:410px; --scene:url(scenes
 html[data-scene="rituals"]   { --sheet:#f6f9f6; --scene:url(scenes/rituals.svg);    --sky:linear-gradient(#1d3325, #33292f 40%, #4a303c calc(100% - 130px), #2f2029);
   /* Here the sun is a ring. */
   --sun-disc:radial-gradient(circle at var(--sun-x) var(--sun-y), #ffd97f00 calc(var(--sun-r) - 12px), var(--sun) calc(var(--sun-r) - 11px) calc(var(--sun-r) - 1px), #ffd97f00 var(--sun-r)) }
+html[data-scene="datacentre"] { --sheet:#f6f9f6; --land:430px; --scene:url(scenes/datacentre.svg); --sky:linear-gradient(#1d3325, #2b3b4d 45%, #6d4f55 calc(100% - 130px), #3a3a28) }
 html[data-scene="ev-costs"]  { --scene:url(scenes/evcalc.svg);     --sky:linear-gradient(#e3f4ee, #e3f4ee) }
 html[data-scene="ev-policy"] { --sheet:#fafbf8; --scene:url(scenes/evpaper.svg);    --sky:linear-gradient(#f1f4e4, #eaf1dc) }
 
@@ -94,6 +95,13 @@ html[data-scene] .sn-site-footer { margin-top:104px }
 html[data-scene] .sn-site-footer::before {
   content:""; position:absolute; inset:auto 0 calc(100% - 1px); height:104px; pointer-events:none;
   background:url(scenes/sundown.svg) var(--sun-x) 100% / 1213px 104px repeat-x, radial-gradient(circle at var(--sun-x) 55px, var(--sun) 33px, #ffd97f00 34px);
+}
+
+/* The data centre stands in front of the sun, so its heading stays short and to the left. */
+@media (min-width:60.01rem) {
+  html[data-scene="datacentre"] .essay-title { padding-block:2.4rem 2.2rem }
+  html[data-scene="datacentre"] .essay-title h1 { font-size:clamp(2.9rem,4.3vw,3.85rem); white-space:nowrap }
+  html[data-scene="datacentre"] .essay-deck { max-width:31rem }
 }
 
 @media (max-width:84rem) {
