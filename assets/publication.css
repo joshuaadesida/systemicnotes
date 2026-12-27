@@ -100,3 +100,5 @@ h3 a:is(:hover,:focus-visible),.project-entry:is(:hover,:focus-visible) h3 { tex
 .essay-lead img { display:block; width:100%; height:auto; border-radius:14px }
 .essay-lead p:not(.meta) { font-size:1.06rem; line-height:1.56; color:#283d34 }
 @media (max-width:44.999rem) { .essay-lead { grid-template-columns:1fr; gap:1rem; padding-bottom:1.35rem } }
+@media (min-width:60rem) { .essay-trio { grid-template-columns:repeat(3,1fr) } .essay-trio .essay { padding-inline:clamp(1rem,2vw,1.75rem) } .essay-trio .essay:first-child { padding-left:0 } .essay-trio .essay:last-child { padding-right:0 } }
+@media (min-width:45rem) and (max-width:59.999rem) { .essay-trio { grid-template-columns:1fr; gap:1.35rem } .essay-trio .essay:first-child { padding:0 } .essay-trio .essay + .essay { border-left:0; border-top:1px solid var(--line); padding:1.35rem 0 0 } }
